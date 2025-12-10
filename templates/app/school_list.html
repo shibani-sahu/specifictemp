@@ -1,0 +1,23 @@
+
+{% extends 'app/dummy.html' %}
+
+{% block title %}
+
+<title> School_list</title>
+
+{% endblock %}
+
+{% block body_block %}
+
+     <center>
+    <h1>Schools Are : </h1>  
+        {% for so in QSLSO %}
+        <a href="{{so.pk}}"><h2>{{so}}</h2></a>
+        {% endfor %}
+
+        
+    
+    
+    </center>
+
+{% endblock %}
